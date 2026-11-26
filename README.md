@@ -1,36 +1,67 @@
 # 🎮 ORB ESCAPE — 3D Sliding Puzzle Game
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Algorithms-Puzzle_Solving-8A2BE2?style=for-the-badge" alt="Algorithms">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</p>
+### Think Strategically. Slide Precisely. Escape Successfully.
+
+ORB ESCAPE is an interactive browser-based sliding-block puzzle game that combines algorithmic problem-solving, strategic gameplay, intelligent hints, and engaging visual effects.
+
+Players must strategically move obstacles across a puzzle board to guide a glowing blue orb toward the green exit while staying within the move limit.
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Algorithms](https://img.shields.io/badge/Algorithms-Puzzle_Solving-8A2BE2?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 <p align="center">
-  <strong>An interactive 3D-style sliding puzzle game combining algorithmic problem-solving, strategic gameplay, and intelligent hints.</strong>
-</p>
-
-<p align="center">
-  🧩 Puzzle Solving &nbsp;•&nbsp;
-  🧠 Search Algorithms &nbsp;•&nbsp;
-  🎮 Interactive Gameplay &nbsp;•&nbsp;
-  ✨ Visual Effects
+  🧩 Puzzle Solving &nbsp;•&nbsp; 🧠 Search Algorithms &nbsp;•&nbsp; 🎮 Interactive Gameplay &nbsp;•&nbsp; ✨ Visual Effects
 </p>
 
 ---
 
-## 🎮 About ORB ESCAPE
+## 📑 Table of Contents
 
-**ORB ESCAPE** is a browser-based sliding-block puzzle game in which players must guide a glowing blue orb toward a green exit by strategically moving obstacles across a 3D-style puzzle board.
+- [About the Project](#-about-the-project)
+- [Project Highlights](#-project-highlights)
+- [Features](#-features)
+- [Technologies Used](#-technologies-used)
+- [Technical Skills Demonstrated](#-technical-skills-demonstrated)
+- [Project Architecture](#-project-architecture)
+- [Available Levels](#-available-levels)
+- [Gameplay Instructions](#-gameplay-instructions)
+- [Game Controls](#-game-controls)
+- [Scoring System](#-scoring-system)
+- [Project Structure](#-project-structure)
+- [Installation and Setup](#-installation-and-setup)
+- [Testing and Validation](#-testing-and-validation)
+- [Future Enhancements](#-future-enhancements)
+- [Developer](#-developer)
 
-The game combines **Python-based puzzle-solving logic, JavaScript-powered interactions, and visual feedback** to create a challenging problem-solving experience.
+---
+
+## 🎮 About the Project
+
+**ORB ESCAPE** is a browser-based sliding-block puzzle game that challenges players to guide a glowing blue orb toward a green exit by strategically moving obstacles across a 3D-style puzzle board.
+
+The project combines:
+
+- Python-based puzzle-solving functionality.
+- JavaScript-powered gameplay interactions.
+- HTML and CSS-based game interface.
+- Search-based problem-solving logic.
+- Intelligent hints and game-state tracking.
+- Interactive visual effects and animations.
 
 Players must analyze the board, understand movement constraints, plan their strategies, and reach the exit without exceeding the move limit.
 
-The project explores the practical application of algorithmic thinking in an interactive gaming environment.
+### 🎯 Project Objectives
+
+- Develop an interactive puzzle game.
+- Apply algorithmic thinking to puzzle-solving problems.
+- Implement search-based solution logic.
+- Connect puzzle-solving functionality with gameplay hints.
+- Create an engaging browser-based gaming experience.
+- Demonstrate practical Python and JavaScript development skills.
 
 ---
 
@@ -38,23 +69,23 @@ The project explores the practical application of algorithmic thinking in an int
 
 | Feature | Description |
 |---|---|
-| 🧩 Puzzle Solving | Uses search-based logic to explore puzzle states and find solutions. |
-| 🧠 Optimal Solution Analysis | Determines minimum-move solutions for supported puzzle configurations. |
-| 💡 Intelligent Hints | Provides guidance to help players progress through puzzles. |
+| 🧩 Puzzle Solving | Explores puzzle states to find solutions. |
+| 🧠 Optimal Solution Analysis | Determines minimum-move solutions for supported configurations. |
+| 💡 Intelligent Hints | Recommends moves to help players progress. |
 | 🎮 Interactive Gameplay | Move blocks along their designated paths. |
 | 🗺️ Multiple Levels | Play puzzles with different layouts and difficulty levels. |
-| ↩️ Undo & Restart | Reverse moves and experiment with alternative strategies. |
-| ⏱️ Game-State Tracking | Track moves, elapsed time, and level progress. |
-| 📊 Dynamic Scoring | Evaluate performance using gameplay statistics. |
+| ↩️ Undo and Restart | Reverse moves and restart puzzles. |
+| ⏱️ Game-State Tracking | Track moves, elapsed time, and progress. |
+| 📊 Dynamic Scoring | Evaluate gameplay performance. |
 | ⭐ Star Ratings | Assess puzzle-solving performance. |
-| 🏆 Leaderboard | Record and compare scores, where supported. |
-| ✨ Visual Effects | Features glowing elements, animated creatures, fireflies, a reactive owl, and an orb escape animation. |
+| 🏆 Leaderboard | Compare scores, where supported. |
+| ✨ Visual Effects | Glowing elements, animated creatures, fireflies, and orb escape animations. |
 
 ---
 
-# ✨ Features
+## ✨ Features
 
-## 🧩 Puzzle-Solving System
+### 🧩 1. Puzzle-Solving System
 
 The Python-side puzzle-solving functionality explores possible moves to find a path toward the goal state.
 
@@ -66,107 +97,90 @@ Key capabilities include:
 - Minimum-move solution analysis.
 - Move evaluation and constraint checking.
 
-*The exact search algorithm should be documented after confirming the implementation in the source code.*
+*The exact search algorithm should be identified from the implementation before being documented by name.*
 
----
-
-## 💡 Intelligent Hint System
+### 💡 2. Intelligent Hint System
 
 The hint system connects puzzle-solving logic with the player's gameplay experience.
 
-Players can request guidance when they are unable to identify the next move.
-
 - Get a recommended next move.
-- Understand a possible solution path.
+- Access a possible solution path.
+- Receive guidance when stuck.
 - Continue solving without immediately restarting the level.
 
----
-
-## 🎮 Interactive Gameplay
-
-The game provides a browser-based interface for interacting with the puzzle board.
+### 🎮 3. Interactive Gameplay
 
 Players can:
 
 - Select available puzzle levels.
-- Move blocks along their permitted paths.
-- Monitor their progress.
+- Move blocks along permitted paths.
+- Monitor gameplay progress.
 - Undo previous moves.
-- Restart a puzzle.
-- Use hints when needed.
+- Restart the current puzzle.
+- Request hints.
 - Work toward the exit within the move limit.
 
----
+### 🏆 4. Performance and Scoring
 
-## 🏆 Performance and Scoring
-
-The game incorporates performance-oriented mechanics designed to encourage efficient puzzle-solving.
-
-These include:
+The game includes performance-oriented mechanics designed to encourage efficient puzzle-solving.
 
 - Move tracking.
 - Remaining move allowance.
-- Hint usage.
+- Hint usage tracking.
 - Score calculation.
 - Star-based performance evaluation.
 - Leaderboard functionality, where supported.
 
----
-
-## ✨ Visual Experience
+### ✨ 5. Visual Experience
 
 ORB ESCAPE combines puzzle mechanics with a visually engaging environment.
 
-The documented visual elements include:
-
-- A glowing blue orb.
-- A tilted puzzle board.
+- Glowing blue orb.
+- Tilted puzzle board.
 - Sliding blocks and predefined grooves.
-- A green exit gate.
+- Green exit gate.
 - Animated visual effects.
 - Glowing fireflies and animated creatures.
-- An orb escape animation.
+- Orb escape animation.
 
 ---
 
-# 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-## 🎨 Frontend
+### Frontend
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-- **HTML5:** Structures the browser-based game interface.
-- **CSS3:** Styles the game board and visual elements.
-- **JavaScript:** Handles supported gameplay interactions and interface updates.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Structures the game interface |
+| CSS3 | Styles the board and visual elements |
+| JavaScript | Handles gameplay interactions and interface updates |
 
-## ⚙️ Backend
+### Backend
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-- **Python:** Implements the server-side functionality and puzzle-solving logic.
-- **Puzzle Logic:** Supports solution search, validation, and hint generation.
+| Technology | Purpose |
+|---|---|
+| Python | Server-side functionality and puzzle-solving logic |
+| Puzzle Logic | Solution search, validation, and hint generation |
 
-## 🔧 Development Tools
+### Development Tools
 
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual--studio--code&logoColor=white" alt="Visual Studio Code">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</p>
+- Visual Studio Code
+- Git
+- GitHub
 
-*The actual rendering technology, server implementation, and additional dependencies should be confirmed from the project files before adding specific frameworks or libraries.*
+*Additional frameworks, libraries, and rendering technologies should only be listed after verifying the project dependencies.*
 
 ---
 
-# 🧠 Technical Skills Demonstrated
+## 🧠 Technical Skills Demonstrated
 
-## 1. Data Structures and Algorithms
+### 1. Data Structures and Algorithms
 
 - Search-based problem-solving.
 - Puzzle-state representation.
@@ -175,7 +189,7 @@ The documented visual elements include:
 - Goal-state detection.
 - Minimum-move solution analysis.
 
-## 2. Python Programming
+### 2. Python Programming
 
 - Server-side application logic.
 - Puzzle-solving functionality.
@@ -183,7 +197,7 @@ The documented visual elements include:
 - Hint generation.
 - Backend integration.
 
-## 3. JavaScript and Interactive Development
+### 3. JavaScript Development
 
 - User interaction handling.
 - Browser-based gameplay.
@@ -191,7 +205,7 @@ The documented visual elements include:
 - Game-state updates.
 - Visual feedback.
 
-## 4. Game Logic
+### 4. Game Logic
 
 - Move-limit management.
 - Score calculation.
@@ -199,17 +213,17 @@ The documented visual elements include:
 - Performance evaluation.
 - Puzzle progression.
 
-## 5. Software Development
+### 5. Software Development
 
 - Frontend and backend integration.
 - Testing and verification.
 - Debugging.
 - Modular code organization.
-- Version control using Git and GitHub.
+- Git and GitHub version control.
 
 ---
 
-# 🏗️ Project Architecture
+## 🏗️ Project Architecture
 
 ORB ESCAPE separates the browser-based gameplay experience from the Python-side puzzle-solving functionality.
 
@@ -217,12 +231,12 @@ ORB ESCAPE separates the browser-based gameplay experience from the Python-side 
                     👤 PLAYER
                        |
                        v
-             🌐 BROWSER INTERFACE
+              🌐 BROWSER INTERFACE
                        |
              +---------+---------+
              |                   |
              v                   v
-        🎮 CONTROLS         ✨ VISUALS
+        🎮 CONTROLS          ✨ VISUALS
              |
              v
           GAME STATE
@@ -249,7 +263,7 @@ ORB ESCAPE separates the browser-based gameplay experience from the Python-side 
 
 ---
 
-# 🗺️ Available Levels
+## 🗺️ Available Levels
 
 ORB ESCAPE documents three puzzle levels.
 
@@ -261,15 +275,15 @@ ORB ESCAPE documents three puzzle levels.
 
 ### Understanding the Levels
 
-- **Blocks:** Number of puzzle blocks documented for the level.
+- **Blocks:** Number of puzzle blocks in the level.
 - **Optimal Moves:** Reported minimum number of moves required to solve the puzzle.
 - **Move Limit:** Maximum permitted moves for the challenge.
 
-The optimal move counts and block totals should be verified against the actual puzzle definitions and solver output.
+*Verify these values against the actual puzzle definitions and solver output.*
 
 ---
 
-# 🎯 Gameplay Instructions
+## 🎯 Gameplay Instructions
 
 The objective is simple: **guide the glowing blue orb to the green EXIT gate within the move limit.**
 
@@ -287,22 +301,22 @@ When the orb reaches the exit, the documented completion animation features the 
 
 ---
 
-# 🎮 Game Controls
+## 🎮 Game Controls
 
 | Control | Function |
 |---|---|
-| Drag | Move blocks along their permitted paths |
+| Drag | Move blocks along permitted paths |
 | Undo | Reverse the previous move |
 | Hint 💡 | Request guidance for the next move |
 | Restart | Reset the current puzzle |
 | Pause ⏸️ | Pause gameplay |
 | Level Selector | Switch between puzzles |
 
-*Confirm that each control works in the current browser implementation before publishing the README.*
+*Confirm that each listed control is available in the current implementation.*
 
 ---
 
-# 📊 Scoring System
+## 📊 Scoring System
 
 The documented scoring formula is:
 
@@ -310,18 +324,18 @@ The documented scoring formula is:
 
 | Component | Purpose |
 |---|---|
-| Level | Determines the base score. |
-| Spare Moves | Rewards efficient puzzle completion. |
-| Hints Used | Reduces the score when hints are requested. |
-| Star Rating | Provides an additional performance indicator. |
+| Level | Determines the base score |
+| Spare Moves | Rewards efficient puzzle completion |
+| Hints Used | Reduces the score when hints are requested |
+| Star Rating | Provides an additional performance indicator |
 
-The exact formula and star-awarding rules must be verified against the game's implementation.
+*Verify the exact formula and star-awarding rules against the game's implementation.*
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
-The following is a conceptual representation of the main project files.
+The following is a conceptual representation of the project files.
 
 ```text
 ORB-ESCAPE/
@@ -336,45 +350,43 @@ ORB-ESCAPE/
     └── index.html
 ```
 
-*Update this tree if your actual repository contains additional files or uses a different directory structure.*
+*Update this structure to match the actual repository files.*
 
 ---
 
-# 🚀 Installation and Setup
+## 🚀 Installation and Setup
 
 Follow these steps to run ORB ESCAPE locally.
 
-## 1️⃣ Prerequisites
+### 1. Prerequisites
 
 Install the following:
 
-- Python 3.
-- A modern web browser.
-- Git (optional).
+- Python 3.x
+- A modern web browser
+- Git (optional)
 
-## 2️⃣ Clone the Repository
-
-```bash
-git clone https://github.com/bhanusri-manukonda/ORB-ESCAPE---3D-Game-.git
-```
-
-## 3️⃣ Navigate to the Project
+### 2. Clone the Repository
 
 ```bash
-cd ORB-ESCAPE---3D-Game-
+git clone https://github.com/bhanusri-manukonda/orb-escape-3d-puzzle-game.git
 ```
 
-If the project files are inside a nested `orb-escape` directory, enter that directory before starting the server.
+### 3. Navigate to the Project
 
-## 4️⃣ Start the Server
+```bash
+cd orb-escape-3d-puzzle-game
+```
 
-### Windows
+### 4. Start the Server
+
+**Windows**
 
 ```powershell
 python server.py
 ```
 
-### macOS / Linux
+**macOS / Linux**
 
 ```bash
 python3 server.py
@@ -384,11 +396,11 @@ Run the command from the directory containing `server.py`.
 
 Install any additional dependencies required by the project if the application reports missing packages.
 
-## 5️⃣ Open the Game
+### 5. Open the Game
 
 Open the local address printed by the server in your browser.
 
-For example, if the server listens on port `8000`:
+For example, if the server listens on port 8000:
 
 ```text
 http://localhost:8000
@@ -398,42 +410,34 @@ http://localhost:8000
 
 ---
 
-# 🧪 Testing and Validation
+## 🧪 Testing and Validation
 
-The available project notes report that Python-side verification has been performed for the following:
+The available project notes report Python-side verification for:
 
 - Puzzle solvability.
 - Minimum-move solution verification.
 - Hint generation.
 - Solver verification.
 
-## Current Verification Status
-
-| Component | Status |
-|---|---|
-| Python-side solver checks | Reported as performed |
-| Puzzle solution verification | Reported as performed |
-| Hint generation | Reported as checked |
-| Browser gameplay | Requires manual verification |
-| 3D rendering | Requires manual verification |
-| Mouse dragging | Requires manual verification |
-
-These statuses reflect the available project notes rather than an independent test run.
-
 ### Recommended Manual Tests
 
-- Start the server and open the game.
-- Confirm that each level loads.
-- Move blocks and check movement constraints.
-- Request a hint and verify the recommended move.
-- Test undo and restart.
-- Complete a puzzle and verify the exit animation.
-- Check score calculation and level progression.
-- Inspect the browser console for errors.
+| Area | Verification |
+|---|---|
+| Level Loading | Confirm all levels load correctly |
+| Puzzle Movement | Check block movement constraints |
+| Solver | Verify generated solutions |
+| Hints | Check recommended moves |
+| Undo | Confirm previous moves can be reversed |
+| Restart | Confirm the puzzle resets correctly |
+| Exit Animation | Verify successful completion |
+| Scoring | Check score calculations |
+| Gameplay | Inspect browser console for errors |
+
+*The statuses above are based on the supplied project description, not an independent test execution.*
 
 ---
 
-# 💡 Challenges Addressed
+## 💡 Challenges Addressed
 
 ORB ESCAPE explores several software development challenges:
 
@@ -445,11 +449,9 @@ ORB ESCAPE explores several software development challenges:
 - Integrating browser interactions with Python functionality.
 - Combining game mechanics with visual feedback.
 
-These concepts make the project relevant to algorithmic problem-solving, interactive application development, and software testing.
-
 ---
 
-# 🔮 Future Enhancements
+## 🔮 Future Enhancements
 
 - [ ] Add more challenging puzzle levels.
 - [ ] Document the exact search algorithm and its complexity.
@@ -464,39 +466,31 @@ These concepts make the project relevant to algorithmic problem-solving, interac
 
 ---
 
-# 👩‍💻 Developer
+## 👩‍💻 Developer
 
-<p align="center">
-  <strong>Bhanusri Manukonda</strong><br>
-  Computer Science and Engineering<br>
-  Aspiring Software Developer
-</p>
+### Bhanusri Manukonda
 
-### 💻 Technical Skills
+Computer Science and Engineering  
+Aspiring Software Developer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Algorithms-8A2BE2?style=for-the-badge" alt="Algorithms">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-bhanusri--manukonda-181717?style=for-the-badge&logo=github)](https://github.com/bhanusri-manukonda)
 
-**GitHub Profile:**  
-https://github.com/bhanusri-manukonda
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bhanusri-manukonda-2a30233b3/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dulcet-semolina-aac8d1.netlify.app/)
 
 ---
 
-# 📄 Project Purpose
+## 📄 Project Purpose
 
-ORB ESCAPE is a software development and learning project focused on puzzle-solving logic, interactive gameplay, and algorithmic problem-solving.
+ORB ESCAPE is a software development project focused on puzzle-solving logic, interactive gameplay, and algorithmic problem-solving.
+
+It demonstrates the practical application of Python programming, JavaScript development, search-based problem-solving, and interactive interface design.
 
 ---
 
 <p align="center">
-  <strong>⭐ If you find ORB ESCAPE interesting, consider starring the repository!</strong>
+  ⭐ If you find ORB ESCAPE interesting, consider starring the repository!
 </p>
 
 <p align="center">
